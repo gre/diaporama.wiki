@@ -17,13 +17,41 @@ Slider.js creates a sliderjs namespace in window.
 
 `sliderjs.Slider` is the constructor for creating a new slider. It takes a DOM element container and an options object containing every options to init the Slider with:
 
+### Instanciation
+
 ```
 var options = { ... }
 var container = document.getElementById("mySuperSlider")
 var slider = new sliderjs.Slider(container, options)
 ```
 
-Every option is related to a module having the same name. The value you give to an option is handle by this module.
+**All of the following methods are chainable** (except for getters).
+
+### Get an option
+```
+vae value = slider.opt('optname')
+```
+
+### Set an option
+```
+slider.opt('optname', myNewValue)
+```
+
+### .optname() shortcut
+You can also use the generated method for option.
+
+For instance with the slides option:
+```
+var slides = slider.slides()
+```
+
+and
+```
+slider.slides(myNewSlides)
+```
+
+It's a less safe but more estetic way of using `.opt`.
+
 
 ### Events
 
@@ -40,4 +68,7 @@ slider.modules.stop("modulename")
 slider.modules.start("modulename")
 ```
 
+
 # A module
+
+Every Slider option is related to a module having the same name. The value you give to an option is handle by this module.
