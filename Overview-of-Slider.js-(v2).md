@@ -14,11 +14,12 @@ Slider.js aims to be as customizable and extensible as possible in many ways.
 
 Slider.js creates a sliderjs namespace in window.
 
-sliderjs.Slider is the constructor for creating a new slider. It takes a DOM element container and an options object containing every options to init the Slider with:
+`sliderjs.Slider` is the constructor for creating a new slider. It takes a DOM element container and an options object containing every options to init the Slider with:
 
-```var options = {}
+```
+var options = {}
 var container = document.getElementById("mySuperSlider")
-new sliderjs.Slider(container, options)
+var slider = new sliderjs.Slider(container, options)
 ```
 
 Every option is related to a module having the same name. The value you give to an option is handle by this module.
