@@ -54,14 +54,17 @@ It's a less safe but more estetic way of using `.opt`.
 
 ## Events
 
-Slider.js has a buit in event system:
+Slider.js has a buit in event system. Some events are automatically triggered. For instance every time an option is changed, a `optname+"Changed"` event is triggered.
 
 ### Bind/Unbind an event
 ```
 slider.on("eventname", callback); // see also .once()
 slider.off("eventname", callback);
 ```
-
+### Trigger an event
+```
+slider.trigger("eventname", callback);
+```
 
 ## Modules
 
