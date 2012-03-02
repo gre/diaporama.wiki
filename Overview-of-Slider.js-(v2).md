@@ -11,13 +11,13 @@ Slider.js aims to be as customizable and extensible as possible in many ways.
 * It uses a [mixable template system based on CSS selector](http://blog.greweb.fr/2012/02/css-selector-based-templating-example-with-javascript/).
 * You can easily add your own transitions.
 
-## API
+# API
 
 Slider.js creates a sliderjs namespace in window.
 
-`sliderjs.Slider` is the constructor for creating a new slider. It takes a DOM element container and an options object containing every options to init the Slider with:
+### Basic usage
 
-### Instanciation
+`sliderjs.Slider` is the constructor for creating a new slider. It takes a DOM element container and an options object containing every options to init the Slider with:
 
 ```
 var options = { ... }
@@ -29,7 +29,7 @@ var slider = new sliderjs.Slider(container, options)
 
 ### Get an option
 ```
-vae value = slider.opt('optname')
+var value = slider.opt('optname')
 ```
 
 ### Set an option
@@ -37,10 +37,10 @@ vae value = slider.opt('optname')
 slider.opt('optname', myNewValue)
 ```
 
-### .optname() shortcut
+### Generate option methods
 You can also use the generated method for option.
 
-For instance with the slides option:
+For instance with the _slides_ option:
 ```
 var slides = slider.slides()
 ```
@@ -52,8 +52,18 @@ slider.slides(myNewSlides)
 
 It's a less safe but more estetic way of using `.opt`.
 
+## Events
 
-### Events
+Slider.js has a buit in event system:
+
+### Bind/Unbind an event
+```
+slider.on("eventname", callback); // see also .once()
+slider.off("eventname", callback);
+```
+
+
+## Modules
 
 ### List modules
 
@@ -69,6 +79,6 @@ slider.modules.start("modulename")
 ```
 
 
-# A module
+# Deep into a Slider.js module
 
 Every Slider option is related to a module having the same name. The value you give to an option is handle by this module.
