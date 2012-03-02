@@ -1,11 +1,26 @@
-Slider.js (http://sliderjs.org) is an image slideshow engine built with latest web technologies. It is written in Javascript and relies on CSS Transitions, HTML5 Canvas and WebGL to perform different kind of image transition.
+Slider.js (http://sliderjs.org) is an image slideshow engine built with latest web technologies. It is written in Javascript and relies on CSS Transitions, HTML5 Canvas and WebGL to perform different kind of image transitions.
 
 ## Functional scalability
 
-Slider.js aims to be as extensible as possible in many ways.
+Slider.js aims to be as customizable and extensible as possible in many ways.
 
-* It's based on a scalable architecture: Every part of the Slider is define in a module. Each module access to others through a sandbox which give loose coupling.
+* It's based on a scalable core architecture: Every part of the Slider is define in a module. Each module access to others through a sandbox which give loose coupling.
+* You can pick and load only the modules you want.
+* You can easily create your own module.
 * It uses a [mixable template system based on CSS selector](http://blog.greweb.fr/2012/02/css-selector-based-templating-example-with-javascript/).
 * You can easily add your own transitions.
 
-## Features
+## API
+
+Slider.js creates a sliderjs namespace in window.
+
+sliderjs.Slider is the constructor for creating a new slider. It takes a DOM element container and an options object containing every options to init the Slider with:
+
+```var options = {}
+var container = document.getElementById("mySuperSlider")
+new sliderjs.Slider(container, options)
+```
+
+Every option is related to a module having the same name. The value you give to an option is handle by this module.
+
+For instance the "slides" option is related to the "slides" module which handle all the image slides of the Slider. Its value is an array of (image with title and link).
