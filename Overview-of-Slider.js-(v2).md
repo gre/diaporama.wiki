@@ -6,10 +6,9 @@ It is written in Javascript and relies on CSS Transitions, HTML5 Canvas and GLSL
 Slider.js aims to be as customizable and extensible as possible in many ways.
 
 * It's based on a scalable core architecture: Every part of the Slider is define in a module. Each module access to others through a sandbox which give loose coupling.
-* You can pick and load only the modules you want.
-* You can easily create your own module.
+* You can easily create your own modules, transitions, themes, ...
+* You can pick and load only the modules, transitions, themes you want.
 * It uses a [mixable template system based on CSS selector](http://blog.greweb.fr/2012/02/css-selector-based-templating-example-with-javascript/).
-* You can easily add your own transitions.
 
 # API
 
