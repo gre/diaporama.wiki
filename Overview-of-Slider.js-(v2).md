@@ -91,3 +91,22 @@ slider.modules.start("modulename")
 # Deep into a Slider.js module
 
 Every Slider option is related to a module having the same name. The value you give to an option is handle by this module.
+
+Basically a module is an atomic feature added in the Slider.
+
+...
+
+# Themes
+
+# Transitions
+
+## CSS
+
+## Canvas
+
+## GLSL Shaders
+
+# Unit Testing
+
+# About jQuery and other libraries
+...
