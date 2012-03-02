@@ -1,4 +1,5 @@
-Slider.js (http://sliderjs.org) is an image slideshow engine built with latest web technologies. It is written in Javascript and relies on CSS Transitions, HTML5 Canvas and WebGL to perform different kind of image transitions.
+Slider.js (http://sliderjs.org) is a web image slideshow engine built with latest web technologies. 
+It is written in Javascript and relies on CSS Transitions, HTML5 Canvas and WebGL to perform different kind of image transitions.
 
 ## Functional scalability
 
