@@ -50,7 +50,7 @@ and
 slider.slides(myNewSlides)
 ```
 
-It's a less safe but more estetic way of using `.opt`.
+It's a less safe but more esthetic way of using `.opt`.
 
 ## Events
 
