@@ -68,7 +68,14 @@ slider.trigger("eventname", callback);
 
 ## Modules
 
-### List modules
+The `modules` slider option can be gived in the constructor to load specific modules. By default, every available modules are loaded.
+You can also use `exceptModules` to exclude some modules.
+
+```
+var option = { exceptModules: "pages, loopBar, nextControl" }
+```
+
+### List started modules
 
 ```
 slider.modules.list()
@@ -80,7 +87,6 @@ slider.modules.list()
 slider.modules.stop("modulename")
 slider.modules.start("modulename")
 ```
-
 
 # Deep into a Slider.js module
 
