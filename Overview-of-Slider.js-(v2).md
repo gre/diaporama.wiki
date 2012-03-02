@@ -29,7 +29,9 @@ Every option is related to a module having the same name. The value you give to 
 
 ### List modules
 
-`slider.modules.list()`
+```
+slider.modules.list()
+```
 
 ### Stop/Start a module
 
