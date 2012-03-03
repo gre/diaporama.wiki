@@ -1,3 +1,4 @@
-# The documentation is currently in construction.
+# Home
 
-## Please go back soon!
+## The documentation is currently in construction.
+### Please go back soon!
