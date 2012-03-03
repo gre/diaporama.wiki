@@ -1,1 +1,3 @@
-Welcome to the slider.js wiki!
+# The documentation is currently in construction.
+
+## Please go back soon!
