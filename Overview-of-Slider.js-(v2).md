@@ -23,6 +23,8 @@ Slider.js creates a sliderjs namespace in window.
 var slider = new sliderjs.Slider(document.getElementById("mySuperSlider"), { opt1: 123, opt2: "foo" })
 ```
 
+To know what options to give, please refer to modules. In fact, each option is handle by a module having the same name. See the related module to know what value it can take.
+
 **All of the following methods are chainable** (except for getters).
 
 ### Get an option
