@@ -9,7 +9,7 @@ Slider.js aims to be as customizable and extensible as possible in many ways.
 * You can easily create your own modules, transitions, themes, ...
 * You can pick and load only the modules, transitions, themes you want.
 * It uses a [mixable template system based on CSS selector](http://blog.greweb.fr/2012/02/css-selector-based-templating-example-with-javascript/).
-* Most of the module is configurable with an option.
+* Mmodules are configurable with options.
 
 # API
 
