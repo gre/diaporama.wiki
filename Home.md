@@ -1,6 +1,3 @@
-# Home
+The documentation is available here:
 
-## The documentation is currently in construction.
-### Please go back soon!
-
-It will be ready for the Slider.js v2 release :)
+[**http://gre.gitbooks.io/diaporama/content/**](http://gre.gitbooks.io/diaporama/content/)
